@@ -1,0 +1,12 @@
+{
+  "$schema": "https://apify.com/schemas/v1/output.ide.json",
+  "actorOutputSchemaVersion": 1,
+  "title": "Public APIs directory output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Public APIs directory",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

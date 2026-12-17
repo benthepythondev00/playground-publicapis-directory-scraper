@@ -1,0 +1,10 @@
+# Public APIs Directory Scraper JSON schema explorer
+
+> Free offline utility by benthepythondev. Find publicapis.dev resource rows in an Apify JSON export and prepare a capped Python or cURL call.
+
+## Reference
+
+- [Actor](https://apify.com/benthepythondev/publicapis-directory-scraper): Paid runs on Apify.
+- [Usage and sample provenance](https://github.com/benthepythondev00/playground-publicapis-directory-scraper#readme): The first resource in the local Animals parser sample was row 59 of 93. This position can change.
+- [Input](https://github.com/benthepythondev00/playground-publicapis-directory-scraper/blob/main/schema/input.json): maxResults applies to each URL.
+- [Python example](https://github.com/benthepythondev00/playground-publicapis-directory-scraper/blob/main/examples/directory.py): Previews by default. Only --run starts a paid call.

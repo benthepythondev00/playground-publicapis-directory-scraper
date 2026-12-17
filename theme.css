@@ -1,0 +1,81 @@
+@font-face{font-family:Plex;src:url(data:font/woff2;base64,__FONT__) format("woff2");font-weight:100 700}
+:root{--ink:#162638;--blue:#1251af;--muted:#526578;--rule:#d8dfe7;--paper:#f5f8fb;--category:#64768a;--other:#e6ecf2}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.48 Plex,Arial,sans-serif}
+.wrap{width:min(1200px,92%);margin:auto}
+header{border-bottom:1px solid var(--rule)}
+header .line{min-height:74px}
+h1,h2,p,pre{margin:0}
+h1{font-size:21px;font-weight:600;letter-spacing:-.4px}
+h2{font-size:28px;line-height:1.2;font-weight:550;letter-spacing:-.8px}
+a{color:var(--blue);text-underline-offset:4px}
+.line,.legend,.actions,.tabs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.line{justify-content:space-between}
+.columns{display:grid;grid-template-columns:52% 48%;padding:36px 0}
+section{min-width:0}
+.columns section:first-child{padding-right:40px}
+.columns section+section{padding-left:40px;border-left:1px solid var(--rule)}
+#requestTitle{line-height:44px}
+p,footer{font-size:15px;color:var(--muted);max-width:76ch;margin:8px 0 20px}
+label,button,summary{font-weight:550}
+button,select,input,textarea{font:inherit;color:inherit;background:white;border:1px solid #aebac7;border-radius:6px;max-width:100%;padding:8px 12px;min-height:44px}
+button,summary,select{cursor:pointer}
+button{font-weight:500;font-size:15px}
+button:hover,select:hover,summary:hover{background:var(--paper);color:var(--blue)}
+:focus-visible{outline:3px solid #d06600;outline-offset:3px}
+button:disabled,select:disabled{opacity:.55;cursor:default}
+textarea{width:100%;margin:7px 0 10px;resize:vertical;font:15px/1.6 monospace}
+label span,.reference span,output{font-size:14px;color:var(--muted);font-weight:400;margin-left:6px}
+input[type=number]{width:94px;font-variant-numeric:tabular-nums}
+#map{display:grid;grid-template-columns:repeat(31,1fr);gap:4px;margin:26px 0 14px}
+#map i,.legend i{background:var(--other);height:22px;border-radius:2px}
+#map .category,.legend .category{background:var(--category);height:13px;align-self:end}
+#map .resource,.legend .resource{background:var(--blue)}
+.legend{font-size:14px;gap:8px 18px}
+.legend i{display:inline-block;width:11px;height:13px;vertical-align:-1px;margin-right:6px}
+.finding{font-size:17px;color:var(--ink);margin:18px 0 24px}
+select{max-width:64%;text-overflow:ellipsis}
+pre{font:14px/1.58 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;tab-size:2;background:var(--paper);padding:16px;border-radius:6px;margin:12px 0;max-height:340px}
+#record{color:#204468}
+#price{padding:12px 0 16px;margin-top:8px;border-bottom:1px solid var(--rule);font-variant-numeric:tabular-nums}
+#price b{color:var(--blue);font-size:19px;font-weight:600}
+#fileError,.error{color:#a7241c}
+.toolbar{margin-top:16px}
+.tabs{gap:4px}
+.tabs button{border:0;padding:8px 10px;color:var(--muted)}
+.tabs button[aria-pressed=true]{background:#e8f1ff;color:#0c499f;font-weight:600}
+#copy{background:var(--blue);color:white;border-color:var(--blue)}
+#copy:hover{background:#093d88}
+#code{background:var(--ink);color:#e1f1ff;max-height:330px}
+#hint{margin-top:14px}
+.reference,footer{border-top:1px solid var(--rule);padding:28px 0}
+details{border-top:1px solid var(--rule)}
+summary{padding:14px 0}
+footer{max-width:100%;margin-top:0}
+@media(max-width:900px){
+.columns{display:block;padding:24px 0}
+.columns section:first-child{padding:0 0 20px}
+.columns section+section{padding:20px 0 0;border-left:none;border-top:1px solid var(--rule)}
+}
+@media(max-width:540px){
+.wrap{width:calc(100% - 32px)}
+header .line{gap:0;padding:12px 0}
+header a{font-size:15px;padding:8px 0}
+h1{font-size:20px}
+h2{font-size:22px}
+.line{gap:8px}
+button{padding:8px 10px;font-size:14px}
+pre{font-size:13px;padding:12px}
+#map{gap:3px;margin-top:16px}
+.legend{gap:8px 12px;font-size:13px}
+.finding{font-size:16px;margin:12px 0 16px}
+.tabs button{padding:8px}
+textarea{font-size:16px}
+}
+nav{display:none}
+#field{margin:0 0 8px 10px;width:min(220px,60%)}
+#matches:empty{margin:0 0 10px}
+@media(max-width:900px){
+nav{display:flex;gap:22px;border-bottom:1px solid var(--rule)}
+nav a{font-size:15px;line-height:48px}
+}

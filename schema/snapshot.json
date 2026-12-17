@@ -1,0 +1,21 @@
+{
+  "actor": "benthepythondev/publicapis-directory-scraper",
+  "id": "sMFHfhHu2Rp9pWkqw",
+  "build": "1.0.5",
+  "buildId": "VXIXJ4B6cFIvZna8W",
+  "memory": 1024,
+  "pricing": {
+    "apify-actor-start": {
+      "FREE": 5e-05,
+      "BRONZE": 4.5e-05,
+      "SILVER": 4.25e-05,
+      "GOLD": 4e-05
+    },
+    "apify-default-dataset-item": {
+      "FREE": 0.002,
+      "BRONZE": 0.0018,
+      "SILVER": 0.0017,
+      "GOLD": 0.0016
+    }
+  }
+}
